@@ -171,7 +171,7 @@ Registers listed in array VMStateField[] will be allocated orderly from 0x0. Tha
 
 All registers' address offset look like this:
 
-![img](offset.png "Address Offset of Registers"	)
+![img](https://github.com/kaiyuanl/misc/blob/master/offset.png "Address Offset of Registers"	)
 
 So following macros list the offset of registers.
 
@@ -308,7 +308,7 @@ We select virtex-ml507 to test DES device. Its source code is `hw/misc/ppc/virte
 
 From code, we can see that many other devices exist on this board and are attached to system bus. We find an address `0x83c02000` that doesn't cover other devices, and allocate to DES device as base address. 
 
-![img](addrmap.png "Bus address space")
+![img](https://github.com/kaiyuanl/misc/blob/master/addrmap.png "Bus address space")
 
 Then we initialize DES device and attach it to bus at `0x83c02000`.
 
@@ -447,7 +447,7 @@ Now we run this program on virtex-ml507 board emulating by Qemu.
 
 Result:
 
-![](demo_result.png)
+![img](https://github.com/kaiyuanl/misc/blob/master/demo_result.png)
 
 #Conclusion
 
