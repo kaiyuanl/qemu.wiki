@@ -16,7 +16,7 @@ This document covers following topics:
 
 - We will have a look at what are PowerPC, Qemu, and DES, and how to utilize them. Then we will run a DES software program within Qemu to have big picture of Qemu and DES.
 
-- DES Hardware design of DES device and how it works.
+- Hardware design of DES device and how it works.
 
 - Have a try to add our custom DES device to Qemu, and write a bare-metal program to verify its functions. 
 
