@@ -108,7 +108,7 @@ It will generate key file like you do it in preview section **About DES**, excep
 
 - **IN_ADDR** stores the beginning address of chars memory area that input string locates.
 
-- **OUT_ADDR** stores the beginning address of chars memory area that output string will be locate.
+- **OUT_ADDR** stores the beginning address of chars memory area that output string will be located.
 
 - **MODE** is used to control process and show status of DES device. There are four modes, 
 	- **GENERATEKEY\_MODE** 
