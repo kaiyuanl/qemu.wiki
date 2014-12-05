@@ -8,7 +8,7 @@ Tianjin University
 </center>
 
 #Overview
-This document originates from course SoC Design (S216GE19) instructed by Pro. Wei Guo. As a homework, we need to try to add an encryption device to a board with PowerPC chip so that embedded software program can utilize this device we add to encrypt/decrypt. 
+This document originates from course SoC Design (S216GE19) instructed by Prof. Wei Guo. As a homework, we need to try to add an encryption device to a board with PowerPC chip so that embedded software program can utilize this device we add to encrypt/decrypt. 
 
 The encryption device will be implemented with DES (**D**ata **E**ncryption **S**tandard) algorithm. In order to make necessary preparation for next research project, the emulator/virtualizer we choose is Qemu. 
 
